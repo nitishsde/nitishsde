@@ -34,7 +34,7 @@ Passionate Software Engineer and Java Developer focused on building scalable web
 </a>
 
 <a href="https://aws.amazon.com/" target="_blank">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Q7shRgwV_zkpML99cXANBS4Y74D4WJ7CBxsEAKpy1w&s" alt="AWS" title="Amazon Web Services" width="55" height="55" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Q7shRgwV_zkpML99cXANBS4Y74D4WJ7CBxsEAKpy1w&s" alt="AWS" title="Amazon Web Services" width="60" height="55" />
 </a>&nbsp;&nbsp;
 
 <a href="https://www.w3schools.com/css/" target="_blank">
